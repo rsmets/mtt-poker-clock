@@ -1,0 +1,17 @@
+{
+  "name": "MTT Clock",
+  "short_name": "MTT Clock",
+  "start_url": "./#/display",
+  "display": "standalone",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
